@@ -56,4 +56,5 @@ public void customFunction(Player player){
         System.out.println("Boost end time (in miliseconds): " + xpb.getEndTime());
         ///xpb.clear(); //Clears/Removes Boost
     }
-}```
+}
+```
