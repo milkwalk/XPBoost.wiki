@@ -42,3 +42,18 @@ boost.putCondition(Condition.MCMMO, false);
 ## Advanced options
 
 _TBA_
+
+***
+More examples
+```java
+public void customFunction(Player player){
+    UUID id = player.getUniqueId();
+    if(XPBoostAPI.hasBoost(id)){
+        XPBoost xpb = XPBoostAPI.getBoost(id);
+        System.out.println("Player boost: " + xpb.getBoost());
+        System.out.println("Player boost duration: " + xpb.getBoostTime());
+        System.out.println("Time remaining: (in seconds) " + xpb.getTimeRemaining());
+        System.out.println("Boost end time (in miliseconds): " + xpb.getEndTime());
+        ///xpb.clear(); //Clears/Removes Boost
+    }
+}```
