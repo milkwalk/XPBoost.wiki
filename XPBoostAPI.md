@@ -24,6 +24,7 @@ Will set a boost for a player, if player already has a boost and you are setting
 
 Duration is in seconds.
 
+_Example_
 ```java
 XPBoost boost = XPBoostAPI.setPlayerBoost(uuid, 2.0, 300);
 ```
