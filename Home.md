@@ -1,1 +1,4 @@
-Welcome to the XPBoostV2 wiki!
+Welcome to the XPBoost wiki!
+***
+
+Some basic documentation for this plugin.
