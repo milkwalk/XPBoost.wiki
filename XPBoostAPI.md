@@ -4,7 +4,9 @@ Add XPBoost as dependency first through maven or directly as jar, then you are a
 
 ## Checking if player has boost
 
-`XPBoostAPI.hasBoost(Player player)`
+```java
+XPBoostAPI.hasBoost(Player player)
+```
 
 ## Getting player's boost
 
