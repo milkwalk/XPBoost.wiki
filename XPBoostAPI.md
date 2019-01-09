@@ -13,3 +13,5 @@ Add XPBoost as dependency first through maven or directly as jar, then you are a
 Will return players XPBoost or `null` if player doesn't have any active boost
 
 ## Setting new boost
+
+`XPBoostAPI.setPlayerBoost(UUID id, double boost, int duration);`
