@@ -1,6 +1,6 @@
 # Conditions
 
-There are several conditions present in the XPBoost, each codition is specific to a certain plugin and only affects experience for that plugin. With conditions you are able to create boosts that affect only certain experiences (e.g. a boost that affects only `vanilla` and `mcmmo` experience).
+There are several conditions present in XPBoost, each codition is specific to a certain plugin and only affects experience for that plugin. With conditions you are able to create boosts that affect only certain experiences (e.g. a boost that affects only `vanilla` and `mcmmo` experience).
 
 ## List of conditions
 
