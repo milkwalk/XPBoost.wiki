@@ -20,6 +20,10 @@ Will set a boost for a player, if player already has a boost and you are setting
 
 Duration is in seconds.
 
+```java
+XPBoost boost = XPBoostAPI.setPlayerBoost(uuid, 2.0, 300);
+```
+
 ## Conditions
 
 This is an example how to set `MCMMO` condition to `false` (disable mcmmo experience for this boost)
