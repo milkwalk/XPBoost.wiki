@@ -1,6 +1,6 @@
 # XPBoost api and how to use it.
 
-Add XPBoost as dependency first through maven or directly as jar, then you are able to access `XPBoostAPI`.
+Add XPBoost as dependency first through maven or directly as jar, then you are able to access `XPBoostAPI`. Most of the stuff is self-explanatory, but here are some notes anyways.
 
 ## Checking if player has boost
 
