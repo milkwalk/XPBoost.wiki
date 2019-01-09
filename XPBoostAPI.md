@@ -2,7 +2,7 @@
 
 Add XPBoost as dependency first through maven or directly as jar, then you are able to access `XPBoostAPI`.
 
-## Checking player's boost
+## Checking if player has boost
 
 `XPBoostAPI.hasBoost(Player player)`
 
@@ -18,4 +18,10 @@ Will return players XPBoost or `null` if player doesn't have any active boost
 
 Will set a boost for a player, if player already has a boost and you are setting boost with the same multiplier, then the lenght of the boost is just being extended.
 
-## Chaning conditions
+## Setting or changing boost conditions
+
+This is an example how to set `MCMMO` condition to false (disable mcmmo experience for this boost)
+```java
+XPBoost boost = XPBoostAPI.getBoost(player);
+boost.putCondition(Condition.MCMMO, false);
+```
