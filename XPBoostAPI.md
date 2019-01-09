@@ -20,7 +20,7 @@ Will set a boost for a player, if player already has a boost and you are setting
 
 ## Setting or changing boost conditions
 
-This is an example how to set `MCMMO` condition to false (disable mcmmo experience for this boost)
+This is an example how to set `MCMMO` condition to `false` (disable mcmmo experience for this boost)
 ```java
 XPBoost boost = XPBoostAPI.getBoost(player);
 boost.putCondition(Condition.MCMMO, false);
