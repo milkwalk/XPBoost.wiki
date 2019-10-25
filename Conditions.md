@@ -9,6 +9,7 @@ There are several conditions present in XPBoost, each codition is specific to a 
 * SKILLAPI
 * HEROES
 * JOBS
+* MYPET
 
 ## How to use conditions? 
 
